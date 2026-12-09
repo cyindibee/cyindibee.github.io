@@ -4,6 +4,7 @@ url: "https://cyindibee.github.io"
 baseurl: ""
 
 github_url: "https://github.com/cyindibee"
+wordpress_url: "https://cyindibee.hpcf.upr.edu/"
 
 # Funding line shown in the footer of every page.
 # Put the official NSF logo at assets/img/nsf-logo.png (it is shown only if the file exists).

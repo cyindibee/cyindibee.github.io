@@ -21,3 +21,5 @@ The goal is to give biologists reliable, large-scale measurements of what each b
 This project is funded by the National Science Foundation under grant [{{ site.nsf.award }}]({{ site.nsf.award_url }}): “{{ site.nsf.title }}”.
 
 See the [Team](/team/) and [Publications](/publications/) pages for the people and results of the project.
+
+Photos and more about the project are also on the [CyIndiBee project page]({{ site.wordpress_url }}).
